@@ -56,12 +56,11 @@ function searchRecommendations() {
 
     // Country keyword variations
     else if (['country', 'countries'].includes(input)) {
-        recommendations = (travelData.countries || []).flatMap(country =>
-            (country.cities || []).map(city => ({
-                ...city,
-                countryName: country.name
-            }))
-        );
+        recommendations = (travelData.countries || []).map(country => ({
+            name: country.name,
+            imageUrl: country.cities?.[0]?.imageUrl,
+            description: `Explore ${country.name}. ${country.cities?.[0]?.description || ''}`
+        }));
     }
 
     // Handle invalid keywords
