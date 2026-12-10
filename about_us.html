@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - FGtravels</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fb;
+        }
+
+        nav {
+            background-color: #102b55;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav h2 {
+            color: white;
+            margin: 0;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav ul a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav ul a:hover {
+            color: #00c8ff;
+        }
+
+        .about-section {
+            padding: 50px 30px;
+            text-align: center;
+        }
+
+        .about-section h1 {
+            color: #102b55;
+            font-size: 36px;
+        }
+
+        .about-section p {
+            max-width: 850px;
+            margin: 20px auto;
+            line-height: 1.7;
+            font-size: 17px;
+        }
+
+        .team-section {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .team-section h2 {
+            color: #102b55;
+        }
+
+        .team-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .team-card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .team-card h3 {
+            color: #102b55;
+        }
+
+        .team-card p {
+            color: #555;
+        }
+
+        @media (max-width: 650px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .team-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">
+            <h2>FGtravels</h2>
+        </div>
+
+        <ul>
+            <li><a href="travel_recommendation.html">Home</a></li>
+            <li><a href="about_us.html">About Us</a></li>
+            <li><a href="contact_us.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <section class="about-section">
+        <h1>About FGtravels</h1>
+
+        <p>
+            FGtravels is dedicated to helping people discover
+            beautiful destinations around the world. We provide
+            travel recommendations to help visitors explore
+            amazing beaches, historical temples and exciting
+            countries.
+        </p>
+
+        <p>
+            Our goal is to make travel planning easier by helping
+            people find interesting places, discover new
+            experiences and plan memorable adventures.
+        </p>
+    </section>
+
+    <section class="team-section">
+        <h2>Meet Our Team</h2>
+
+        <div class="team-container">
+
+            <div class="team-card">
+                <h3>John Smith</h3>
+                <p>Founder &amp; CEO</p>
+            </div>
+
+            <div class="team-card">
+                <h3>Mary Johnson</h3>
+                <p>Travel Manager</p>
+            </div>
+
+            <div class="team-card">
+                <h3>David Brown</h3>
+                <p>Travel Consultant</p>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>

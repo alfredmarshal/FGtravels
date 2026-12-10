@@ -1,0 +1,81 @@
+{
+    "countries": [
+      {
+        "id": 1,
+        "name": "Australia",
+        "cities": [
+          {
+            "name": "Sydney, Australia",
+            "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLc1e7F5-Mn9UIfhmSCwVvrmUYOz8SQyjJSCNnSThFjcAi79NN1-QI1BDveKPg1KmAVY1kVfRl9krO8-sNcMdZf-8EdUkXBosgUdAT9qk7zyQGfelCj6t_92pi6jiNIOK7QLjpYZvA=w326-h312-n-k-no",
+            "description": "A vibrant city known for its iconic landmarks like the Sydney Opera House and Sydney Harbour Bridge."
+          },
+          {
+            "name": "Melbourne, Australia",
+            "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdYPIfRqwwx7R1d_UyNkQydkrTzfCOLuBGi-t5NFv7KhUdMtf8Etoirhe7USxVEvIuXEgQlT3wXJFEHZhcp9-AJNxgtu62hhgCcaJU_uQXix_MWWIAYyzxI96bIqa-sA1zoUDeqR2Mb210=w163-h156-n-k-no",
+            "description": "A cultural hub famous for its art, food, and diverse neighborhoods."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Japan",
+        "cities": [
+          {
+            "name": "Tokyo, Japan",
+            "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcl-d0ooLsDrMaGXXbPmhqtNJKmcbRtxFSVgwMKLu0p_u0lKGHfUZ6PPE24Vw9ISCe-wv2KsUf5nAElQiuvjN0gbVk3PZND9Tg-l-p-n-fIGvz65pLoFtY89_gCoKWxgh2WEVwLxg=w326-h156-n-k-no",
+            "description": "A bustling metropolis blending tradition and modernity, famous for its cherry blossoms and rich culture."
+          },
+          {
+            "name": "Kyoto, Japan",
+            "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcl-d0ooLsDrMaGXXbPmhqtNJKmcbRtxFSVgwMKLu0p_u0lKGHfUZ6PPE24Vw9ISCe-wv2KsUf5nAElQiuvjN0gbVk3PZND9Tg-l-p-n-fIGvz65pLoFtY89_gCoKWxgh2WEVwLxg=w326-h156-n-k-no",
+            "description": "Known for its historic temples, gardens, and traditional tea houses."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Brazil",
+        "cities": [
+          {
+            "name": "Rio de Janeiro, Brazil",
+            "imageUrl": "enter_your_image_for_rio.jpg",
+            "description": "A lively city known for its stunning beaches, vibrant carnival celebrations, and iconic landmarks."
+          },
+          {
+            "name": "São Paulo, Brazil",
+            "imageUrl": "enter_your_image_for_sao-paulo.jpg",
+            "description": "The financial hub with diverse culture, arts, and a vibrant nightlife."
+          }
+        ]
+      }
+    ],
+    "temples": [
+      {
+        "id": 1,
+        "name": "Angkor Wat, Cambodia",
+        "imageUrl": "enter_your_image_for_angkor-wat.jpg",
+        "description": "A UNESCO World Heritage site and the largest religious monument in the world."
+      },
+      {
+        "id": 2,
+        "name": "Taj Mahal, India",
+        "imageUrl": "enter_your_image_for_taj-mahal.jpg",
+        "description": "An iconic symbol of love and a masterpiece of Mughal architecture."
+      }
+    ],
+    "beaches": [
+      {
+        "id": 1,
+        "name": "Bora Bora, French Polynesia",
+        "imageUrl": "data:image/jpeg;base64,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",
+        "description": "An island known for its stunning turquoise waters and luxurious overwater bungalows."
+      },
+      {
+        "id": 2,
+        "name": "Copacabana Beach, Brazil",
+        "imageUrl": "enter_your_image_for_copacabana.jpg",
+        "description": "A famous beach in Rio de Janeiro, Brazil, with a vibrant atmosphere and scenic views."
+      }
+    ]
+  }
+  
